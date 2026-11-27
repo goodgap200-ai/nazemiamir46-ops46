@@ -2,12 +2,9 @@
 AMIR HOSSEIN NAZEMI
 
 Web Designer | WordPress Developer
-
-Portfolio: "GitHub Portfolio" (https://github.com/nazemiamir46-ops)
-GitHub: "github.com/nazemiamir46-ops" (https://github.com/nazemiamir46-ops)
-Email: [Your professional email]
-Location: [Your country]
-
+GitHub: 
+Email: goodgap200@gmail.com
+Location: Germany 
 ---
 
 PROFESSIONAL SUMMARY
