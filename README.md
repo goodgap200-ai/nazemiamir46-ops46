@@ -1,85 +1,102 @@
- 
 AMIR HOSSEIN NAZEMI
 
-Web Designer | WordPress Developer
-GitHub: 
+Software Developer | Programmer
+
+GitHub: https://github.com/goodgap200-ai/nazemiamir46-ops46/edit/main/README.md
 Email: goodgap200@gmail.com
-Location: Germany 
+Location: Germany
+
 ---
 
 PROFESSIONAL SUMMARY
 
-Creative and motivated Web Designer with practical experience in building and customizing websites using WordPress and Elementor Pro.
+Motivated Software Developer with practical experience in programming and developing personal software projects.
 
-Skilled in creating responsive layouts, landing pages, business websites, and e-commerce websites. Familiar with HTML5, CSS3, and basic JavaScript.
+Proficient in HTML and CSS, with intermediate knowledge of C++, Python, Java, and JavaScript.
 
-A fast learner with strong problem-solving skills, attention to detail, and a passion for learning new technologies and developing practical projects.
+Experienced in modular software development, problem-solving, debugging, and building practical applications. Interested in software engineering, application development, algorithms, and creating reliable software solutions.
 
-Currently looking for opportunities to collaborate on web development projects and gain professional experience.
+A fast learner who enjoys solving technical challenges and continuously improving programming skills.
 
 TECHNICAL SKILLS
 
-Core Skills
+Technology| Proficiency
+HTML5 & CSS3| Advanced
+C++| Intermediate
+Python| Intermediate
+Java| Intermediate
+JavaScript| Intermediate
+Git & GitHub| Intermediate
 
-- WordPress Website Development
-- Elementor Pro
-- HTML5
-- CSS3
-- Responsive Web Design
+SOFTWARE DEVELOPMENT SKILLS
 
-Additional Skills
-
-- WooCommerce
-- E-commerce Website Design
-- Landing Page Development
-- Business Website Design
-- Website Customization
-- Basic JavaScript
-- UI Layout Design
-- Website Troubleshooting
-- WordPress Theme Customization
-
-Tools & Technologies
-
-- WordPress
-- Elementor Pro
-- WooCommerce
-- XAMPP
-- GitHub
-- HTML / CSS / JavaScript
-
-PROJECT EXPERIENCE
-
-WordPress Website Projects
-
-- Designed and developed WordPress websites using Elementor Pro.
-- Created responsive layouts for desktop and mobile devices.
-- Built e-commerce website structures using WooCommerce.
-- Customized website layouts and components.
-- Worked on website design and development from initial setup to final implementation.
-
-Personal Projects
-
-- Developed multiple website concepts and practical projects.
-- Created e-commerce website designs with product, shop, cart, and checkout pages.
-- Practiced website customization and frontend development.
-
-SOFT SKILLS
-
-- Fast Learning
+- Object-Oriented Programming (OOP)
+- Modular Software Architecture
+- Algorithm Design
 - Problem Solving
+- Debugging and Troubleshooting
+- Application Development
+- Code Testing
+- Mathematical Programming
+- Frontend Development
+- Software Design
+
+DEVELOPMENT TOOLS
+
+- Visual Studio Code
+- Visual Studio
+- GCC / G++
+- Git & GitHub
+- Android Studio
+- XAMPP
+
+FEATURED PROJECTS
+
+MAE – Mathematical Analysis Engine
+
+C++ | Software Engineering | Mathematics
+
+Personal software development project focused on building a modular mathematical engine.
+
+- Developing mathematical calculation modules using C++.
+- Implementing geometry and mathematical algorithms.
+- Designing modular and reusable software components.
+- Working on expression processing and mathematical problem-solving.
+- Testing and debugging individual modules.
+
+Project Repository: [Add MAE Repository Link]
+
+SILENT_SHOP
+
+HTML | CSS | JavaScript
+
+Personal e-commerce web application project.
+
+- Developing a responsive e-commerce interface.
+- Implementing shopping cart and product management features.
+- Designing user interfaces and interactive components.
+- Working with frontend application logic.
+
+Project Repository: [Add SILENT_SHOP Repository Link]
+
+PROFESSIONAL STRENGTHS
+
+- Analytical Thinking
+- Problem Solving
+- Fast Learning
+- Independent Learning
 - Creativity
 - Responsibility
 - Attention to Detail
-- Teamwork
-- Self-Motivation
+- Technical Research
 
 CAREER OBJECTIVE
 
-My goal is to improve my web development skills, work on real-world projects, collaborate with international clients, and build a strong professional portfolio.
+Looking for opportunities to contribute to software development projects, participate in programming challenges, collaborate with developers, and gain practical experience through real-world projects.
 
-I am open to remote freelance projects, collaborative development, and internship opportunities.
+Interested in remote software development, open-source collaboration, and project-based programming opportunities.
 
----
+LANGUAGES
 
-Languages: Persian (Native), English (Working proficiency – please adjust to your actual level).
+- Persian: Native
+- English: [Specify your actual proficiency level]
